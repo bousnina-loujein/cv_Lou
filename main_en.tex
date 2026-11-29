@@ -1,0 +1,167 @@
+% ============================================================
+%  CV -- Loujein Bousnina (English version)
+%  Target: embedded systems / IoT engineering position
+%  Style: clean, classic serif (Latin Modern), one page
+%  Build: pdflatex -jobname=cv_loujein_en main_en.tex
+% ============================================================
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper,top=1.4cm,bottom=1.2cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{linkblue}{HTML}{1155CC}
+
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkblue,
+  linkcolor=linkblue,
+  pdftitle={CV - Loujein Bousnina - Embedded Systems and IoT Engineer},
+  pdfauthor={Loujein Bousnina}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ---------- Section titles: bold title + full-width rule ----------
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+% ---------- Dash lists ----------
+\setlist[itemize]{leftmargin=12pt, itemsep=0pt, topsep=0pt, parsep=0pt, label=\textendash, before=\small}
+
+% ---------- Education: date | School --- Degree ... major (right, italic) ----------
+\newcommand{\cvrow}[4]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}p{2.3cm}X@{}}
+    \small #1 & \textbf{#2} --- #3 \hfill\textit{\small #4}\\
+  \end{tabularx}\par\vspace{1pt}%
+}
+
+% ---------- Experience: Type --- Company (left) ... Date (right) ----------
+\newcommand{\cvhead}[2]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}X r@{}}
+    \small\textbf{#1} & \textit{\small #2}\\
+  \end{tabularx}\par\vspace{-1pt}%
+}
+\newcommand{\cvgap}{\vspace{3pt}}
+
+\begin{document}
+
+% ================= HEADER =================
+\begin{center}
+  {\LARGE Loujein Bousnina}\\[4pt]
+  {\large Computer Engineer --- Embedded Systems \& IoT}\\[5pt]
+  {\small +216 24 411 846
+    \quad$|$\quad \href{mailto:loujeinbousnina2020@gmail.com}{loujeinbousnina2020@gmail.com}
+    \quad$|$\quad \href{https://www.linkedin.com/in/loujein-bousnina/}{linkedin.com/in/loujein-bousnina}}\\[1pt]
+  {\small Bardo, Tunisia \quad$|$\quad Driver's license (B)}
+\end{center}
+\vspace{2pt}
+\hrule
+\vspace{2pt}
+
+% ================= PROFILE =================
+\section{Profile}
+{\small
+I completed my engineering degree in computer science at Esprit, specializing in Embedded, Ambient and Mobile
+Software Systems (SLEAM). Passionate about IoT, artificial intelligence and embedded systems, I have built skills
+across the entire chain of a connected device: embedded electronics, IoT communication, data processing, and web
+and mobile applications.\\[2pt]
+\textbf{Objective:} an engineering position in embedded systems and IoT.
+\par}
+
+% ================= EDUCATION =================
+\section{Education}
+\cvrow{2023 -- 2026}{Esprit, Ariana}{Engineering Degree in Computer Science}{Major: Embedded Systems}
+\cvrow{2019 -- 2023}{ISTIC, Borj Cédria}{Bachelor's Degree in Industrial Computer Science}{}
+\cvrow{2019}{Sijoumi High School, Tunis}{Baccalaureate in Technical Sciences}{}
+
+% ================= SKILLS =================
+\section{Technical Skills}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\small\bfseries}p{5cm}>{\small}X@{}}
+  Embedded Systems           & ESP32, Arduino, Raspberry Pi; embedded C/C++ programming \\[1pt]
+  IoT \& Communication       & MQTT, GSM, GPS, RFID/NFC; Node-RED \\[1pt]
+  Programming Languages      & C, C++, Python, JavaScript, TypeScript \\[1pt]
+  Artificial Intelligence    & LSTM networks (anomaly detection); edge AI on NVIDIA Jetson Nano \\[1pt]
+  Web \& Mobile              & React, React Native, Flutter, Node.js, MongoDB \\[1pt]
+  DevOps \& Cloud            & Docker; AWS (Cloud Foundations) \\
+\end{tabularx}
+
+% ================= EXPERIENCE =================
+\section{Professional Experience}
+
+\cvhead{Final-Year Internship --- IoT \& Full-Stack Developer, MakerSkills}{Feb. 2026 -- Aug. 2026}
+\begin{itemize}
+  \item Final-year project ``\textbf{RondeGuard} --- Security Patrol Management System'': real-time tracking of security agents.
+  \item Embedded and IoT side: \textbf{ESP32} device, \textbf{RFID/NFC} checkpoint scanning, \textbf{MQTT} communication.
+  \item Web and mobile apps (React, React Native, Node.js, MongoDB): multi-tenant architecture, role management, Docker.
+\end{itemize}
+\cvgap
+
+\cvhead{Engineering Internship --- SNCFT, Tunisian National Railways (IT Department)}{June 2025 -- Sept. 2025}
+\begin{itemize}
+  \item End-to-end development of an embedded \textbf{real-time train geolocation} system using GPS and IoT technologies.
+  \item Position acquisition on ESP32; data processing and visualization with Node-RED and MongoDB.
+\end{itemize}
+\cvgap
+
+\cvhead{Internship --- SNCFT (IT Department)}{June 2023 -- Aug. 2023}
+\begin{itemize}
+  \item \textbf{SEO} optimization and web page indexing to improve the website's online visibility.
+\end{itemize}
+\cvgap
+
+\cvhead{Bachelor's Final-Year Internship --- SOTRADIES (Technical Department)}{Feb. 2023 -- May 2023}
+\begin{itemize}
+  \item Diagnosis and repair of the control system of a \textbf{4-post vehicle lift}.
+\end{itemize}
+\cvgap
+
+\cvhead{Technician Internship --- Chakira Cable (General Maintenance)}{July 2022 -- Aug. 2022}
+\begin{itemize}
+  \item Design of a security system for an electrical cabinet based on an \textbf{Arduino} microcontroller.
+\end{itemize}
+\cvgap
+
+\cvhead{Internship --- Coficab (Maintenance Department)}{July 2021 -- Aug. 2021}
+\begin{itemize}
+  \item Participated in the maintenance of industrial electrical equipment.
+\end{itemize}
+
+% ================= PROJECTS =================
+\section{Projects --- IoT \& Artificial Intelligence}
+\begin{itemize}
+  \item \textbf{WaterSec (Istidema)} --- Esprit integrated project (2025): smart water management; leak detection
+        using \textbf{LSTM} (85\% accuracy), \textbf{30\% less water waste}; Flutter app, MongoDB.
+  \item \textbf{Smart Health Glove} --- connected glove for health monitoring, with an integrated antenna for wireless communication.
+\end{itemize}
+
+% Template for a new project:
+%  \item \textbf{Project name} --- goal: hardware, protocols (I2C, SPI, UART...), concrete result.
+
+% ================= CERTIFICATIONS =================
+\section{Certifications}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\small\bfseries}p{5cm}>{\small}X>{\itshape\small}r@{}}
+  AWS Academy           & Cloud Foundations & Oct. 2025 \\[1pt]
+  Hashgraph Association & Hashgraph Developer (certificate of participation) & Oct. 2025 \\[1pt]
+  NVIDIA                & AI on Jetson Nano \textbullet{} AI for Anomaly Detection \textbullet{} AI for Predictive Maintenance \textbullet{} Generative AI with Diffusion Models & Jan. 2025 \\[1pt]
+  DataCamp              & AI Fundamentals \textbullet{} AI Ethics & Jan. 2025 \\
+\end{tabularx}
+
+% ================= LANGUAGES & SOFT SKILLS =================
+\section{Languages \& Soft Skills}
+{\small
+\textbf{Languages:} Arabic (native) \quad$|$\quad French (fluent) \quad$|$\quad English (fluent) \quad$|$\quad German (beginner)\\[2pt]
+\textbf{Soft skills:} Autonomy, organization, communication, leadership
+\par}
+
+\end{document}
