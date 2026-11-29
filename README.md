@@ -2,5 +2,5 @@
 
 CV de Loujein Bousnina — systèmes embarqués, IoT, électronique.
 
-- PDF : [main.pdf](main.pdf)
-- Source LaTeX : [main.tex](main.tex) (compilation : `pdflatex main.tex`)
+- PDF : [cv_loujein.pdf](cv_loujein.pdf)
+- Source LaTeX : [main.tex](main.tex) (compilation : `pdflatex -jobname=cv_loujein main.tex`)

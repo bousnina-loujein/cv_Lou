@@ -1,17 +1,18 @@
 % ============================================================
 %  CV -- Loujein Bousnina
 %  Cible : poste en systemes embarques / IoT / electronique
-%  Style : CV compact, serif classique (Latin Modern)
-%  Compilation : pdflatex main.tex
+%  Style : CV sobre, serif classique (Latin Modern), une page
+%  Compilation : pdflatex -jobname=cv_loujein main.tex
 % ============================================================
 \documentclass[10pt,a4paper]{article}
 
-\usepackage[a4paper,top=1.3cm,bottom=1.3cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage[a4paper,top=1.4cm,bottom=1.2cm,left=1.9cm,right=1.9cm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage[french]{babel}
 \usepackage{microtype}
+\usepackage{array}
 \usepackage{tabularx}
 \usepackage{enumitem}
 \usepackage{titlesec}
@@ -24,141 +25,143 @@
   colorlinks=true,
   urlcolor=linkblue,
   linkcolor=linkblue,
-  pdftitle={CV - Loujein Bousnina - Systèmes embarqués et IoT},
+  pdftitle={CV - Loujein Bousnina - Ingénieure Systèmes embarqués et IoT},
   pdfauthor={Loujein Bousnina}
 }
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
-% ---------- Titres de section ----------
-\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\vspace{1pt}\titlerule]
-\titlespacing*{\section}{0pt}{8pt}{4pt}
+% ---------- Titres de section : titre gras + filet pleine largeur ----------
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
 
-% ---------- Listes ----------
-\setlist[itemize]{leftmargin=12pt, itemsep=0pt, topsep=1pt, parsep=0pt, label=\textendash}
+% ---------- Listes a tirets ----------
+\setlist[itemize]{leftmargin=12pt, itemsep=0pt, topsep=0pt, parsep=0pt, label=\textendash, before=\small}
 
-% ---------- Ligne Formation : date | Ecole --- Diplome | note (droite, italique) ----------
+% ---------- Formation : date | Ecole --- Diplome ... specialite (droite, italique) ----------
 \newcommand{\cvrow}[4]{%
   \noindent\begin{tabularx}{\linewidth}{@{}p{2.3cm}X@{}}
     \small #1 & \textbf{#2} --- #3 \hfill\textit{\small #4}\\
-  \end{tabularx}\par\vspace{3pt}%
+  \end{tabularx}\par\vspace{1pt}%
 }
 
-% ---------- Ligne Experience / Projet : Titre (gauche) -- Date (droite) ----------
+% ---------- Experience : Type --- Entreprise (gauche) ... Date (droite) ----------
 \newcommand{\cvhead}[2]{%
   \noindent\begin{tabularx}{\linewidth}{@{}X r@{}}
-    \textbf{#1} & \textit{\small #2}\\
-  \end{tabularx}\vspace{1pt}%
+    \small\textbf{#1} & \textit{\small #2}\\
+  \end{tabularx}\par\vspace{-1pt}%
 }
+\newcommand{\cvgap}{\vspace{3pt}}
 
 \begin{document}
 
 % ================= EN-TETE =================
 \begin{center}
-  {\LARGE Loujein Bousnina}\\[3pt]
-  {\large Systèmes embarqués \textbullet{} IoT \textbullet{} Électronique}\\[4pt]
+  {\LARGE Loujein Bousnina}\\[4pt]
+  {\large Ingénieure en Informatique --- Systèmes Embarqués \& IoT}\\[5pt]
   {\small +216 24 411 846
     \quad$|$\quad \href{mailto:loujeinbousnina2020@gmail.com}{loujeinbousnina2020@gmail.com}
     \quad$|$\quad \href{https://www.linkedin.com/in/loujein-bousnina/}{linkedin.com/in/loujein-bousnina}}\\[1pt]
-  {\small Bardo, Tunisie \quad$|$\quad Né le 04/11/2000 \quad$|$\quad Permis B}
+  {\small Bardo, Tunisie \quad$|$\quad Née le 04/11/2000 \quad$|$\quad Permis B}
 \end{center}
-\vspace{3pt}
+\vspace{2pt}
 \hrule
 \vspace{2pt}
 
 % ================= PROFIL =================
 \section{Profil}
 {\small
-Jeune diplômée du cycle d'ingénieur en informatique, spécialisée en Systèmes Logiciels Embarqués, Ambiants
-et Mobiles (SLEAM). Passionnée par les nouvelles technologies, l'IoT, l'intelligence artificielle et les systèmes
-embarqués. Recherche un poste en systèmes embarqués, IoT ou électronique.
+J'ai terminé mon cycle d'ingénieur en informatique à Esprit, spécialité Systèmes Logiciels Embarqués,
+Ambiants et Mobiles (SLEAM). Mon projet de fin d'études, une solution IoT de gestion de rondes de sécurité,
+et mes stages m'ont appris à maîtriser toute la chaîne d'un objet connecté, du capteur jusqu'à l'application
+web et mobile. Passionnée par l'IoT, l'intelligence artificielle et les systèmes embarqués.\\[2pt]
+\textbf{Objectif :} poste d'ingénieure en systèmes embarqués, IoT ou électronique.
 \par}
 
 % ================= FORMATION =================
 \section{Formation}
-\cvrow{2023 -- 2026}{Esprit, Ariana}{Cycle d'ingénieur en informatique, spécialité \textbf{SLEAM}\newline
-  \textit{\small Systèmes Logiciels Embarqués, Ambiants et Mobiles}}{}
+\cvrow{2023 -- 2026}{Esprit, Ariana}{Cycle d'ingénieur en informatique}{Spéc. : Systèmes embarqués (SLEAM)}
 \cvrow{2019 -- 2023}{ISTIC, Borj Cédria}{Licence en Informatique Industrielle}{}
-\cvrow{2019}{Lycée Sijoumi, Tunisie}{Baccalauréat Sciences Techniques}{}
+\cvrow{2019}{Lycée Sijoumi, Tunis}{Baccalauréat Sciences Techniques}{}
 
 % ================= COMPETENCES =================
 \section{Compétences techniques}
-\noindent\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{5.2cm}X@{}}
-  Embarqué \& électronique    & \small ESP32, Arduino, Raspberry Pi, C/C++ embarqué \\[2pt]
-  IoT \& communication        & \small MQTT, GSM, RFID/NFC, GPS, Node-RED \\[2pt]
-  Langages \& IA              & \small C, C++, Python, JavaScript, TypeScript ; modèles LSTM \\[2pt]
-  Web, mobile \& DevOps       & \small React, React Native, Flutter, Node.js, MongoDB, Docker \\[2pt]
-  Savoir-être                 & \small Autonomie, organisation, communication, leadership \\
+\noindent\begin{tabularx}{\linewidth}{@{}>{\small\bfseries}p{5cm}>{\small}X@{}}
+  Systèmes embarqués         & ESP32, Arduino, Raspberry Pi ; programmation C/C++ embarqué \\[1pt]
+  IoT \& communication       & MQTT, GSM, GPS, RFID/NFC ; Node-RED \\[1pt]
+  Langages                   & C, C++, Python, JavaScript, TypeScript \\[1pt]
+  Intelligence artificielle  & Réseaux LSTM (détection d'anomalies) ; IA embarquée sur NVIDIA Jetson Nano \\[1pt]
+  Web \& mobile              & React, React Native, Flutter, Node.js, MongoDB \\[1pt]
+  DevOps \& cloud            & Docker ; AWS (Cloud Foundations) \\
 \end{tabularx}
 
 % ================= EXPERIENCE =================
 \section{Expérience professionnelle}
 
-\cvhead{MakerSkills --- Stage PFE : Développeur IoT \& Full-Stack}{Fév. 2026 -- Août 2026}
+\cvhead{Stage PFE --- Développeuse IoT \& Full-Stack, MakerSkills}{Févr. 2026 -- Août 2026}
 \begin{itemize}
-  \item \textbf{RondeGuard} : solution IoT de suivi d'agents en temps réel (\textbf{ESP32, MQTT, RFID/NFC}).
-  \item Applications mobile et web (React Native, React, Node.js, MongoDB, Docker).
+  \item Projet de fin d'études « \textbf{RondeGuard} --- Système de gestion de rondes de sécurité » : suivi des agents en temps réel.
+  \item Volet embarqué et IoT : boîtier \textbf{ESP32}, lecture \textbf{RFID/NFC} des points de contrôle, communication \textbf{MQTT}.
+  \item Applications web et mobile (React, React Native, Node.js, MongoDB) : multi-société, gestion des rôles, Docker.
+\end{itemize}
+\cvgap
+
+\cvhead{Stage ingénieur --- SNCFT (Département Informatique)}{Juin 2025 -- Sept. 2025}
+\begin{itemize}
+  \item Réalisation complète d'un système embarqué de \textbf{géolocalisation des trains en temps réel} par GPS, basé sur l'IoT.
+  \item Acquisition des positions sur ESP32 ; traitement et visualisation des données avec Node-RED et MongoDB.
+\end{itemize}
+\cvgap
+
+\cvhead{Stage --- SNCFT (Département Informatique)}{Juin 2023 -- Août 2023}
+\begin{itemize}
+  \item Optimisation \textbf{SEO} et indexation des pages web pour améliorer la visibilité en ligne du site.
+\end{itemize}
+\cvgap
+
+\cvhead{Stage PFE Licence --- SOTRADIES (Département Technique)}{Févr. 2023 -- Mai 2023}
+\begin{itemize}
+  \item Diagnostic et remise en état du système de commande d'un \textbf{pont élévateur à 4 colonnes}.
+\end{itemize}
+\cvgap
+
+\cvhead{Stage technicien --- Chakira Cable (Maintenance Générale)}{Juil. 2022 -- Août 2022}
+\begin{itemize}
+  \item Conception d'un système de sécurité pour armoire électrique à base de microcontrôleur \textbf{Arduino}.
+\end{itemize}
+\cvgap
+
+\cvhead{Stage --- Coficab (Département Maintenance)}{Juil. 2021 -- Août 2021}
+\begin{itemize}
+  \item Participation à la maintenance des équipements électriques industriels.
 \end{itemize}
 
-\cvhead{SNCFT, Département Informatique --- Stage ingénieur}{Juin 2025 -- Sept. 2025}
-\begin{itemize}
-  \item Système de \textbf{localisation des trains en temps réel} par GPS et IoT.
-  \item ESP32, Node-RED et MongoDB pour le traitement et la visualisation des données.
-\end{itemize}
-
-\cvhead{SNCFT, Département Informatique --- Stage}{Juin 2023 -- Août 2023}
-\begin{itemize}
-  \item Optimisation \textbf{SEO} et indexation des pages web pour améliorer la visibilité en ligne.
-\end{itemize}
-
-\cvhead{SOTRADIES, Département Technique --- Stage PFE licence}{Fév. 2023 -- Mai 2023}
-\begin{itemize}
-  \item Remise en état de la commande d'un pont élévateur à 4 colonnes.
-\end{itemize}
-
-\cvhead{Chakira Cable, Maintenance générale --- Stage technicien}{Juil. 2022 -- Août 2022}
-\begin{itemize}
-  \item Conception d'un système de sécurité pour armoire électrique à base de microcontrôleurs \textbf{Arduino}.
-\end{itemize}
-
-\cvhead{Coficab, Département Maintenance --- Stage}{Juil. 2021 -- Août 2021}
-\begin{itemize}
-  \item Maintenance d'équipements électriques industriels.
-\end{itemize}
 % ================= PROJETS =================
-\section{Projets académiques}
-
-\cvhead{WaterSec (Istidema) --- Projet intégré, Esprit}{Fév. 2025 -- Juin 2025}
+\section{Projets --- IoT \& Intelligence artificielle}
 \begin{itemize}
-  \item Solution intelligente de gestion de l'eau (application Flutter, MongoDB).
-  \item Détection de fuites par \textbf{LSTM} (85\,\% de précision) ; \textbf{$-$30\,\% de gaspillage d'eau}.
-\end{itemize}
-
-\cvhead{Smart Health Glove --- Gant connecté de santé (wearable)}{}
-\begin{itemize}
-  \item Gant intelligent de suivi de la santé, avec antenne intégrée pour la communication sans fil.
+  \item \textbf{WaterSec (Istidema)} --- projet intégré Esprit (2025) : gestion intelligente de l'eau ; détection de fuites
+        par \textbf{LSTM} (85\,\% de précision), \textbf{$-$30\,\% de gaspillage} ; application Flutter, MongoDB.
+  \item \textbf{Smart Health Glove} --- gant connecté de suivi de santé, avec antenne intégrée pour la communication sans fil.
 \end{itemize}
 
 % Format pour ajouter un projet :
-% \cvhead{Titre du projet --- type}{2025}
-% \begin{itemize}
-%   \item Objectif du projet et votre rôle.
-%   \item Matériel et technologies : carte, capteurs, protocoles (I2C, SPI, UART...).
-%   \item Résultat concret (mesure, démonstration, note...).
-% \end{itemize}
+%  \item \textbf{Nom du projet} --- objectif : matériel, protocoles (I2C, SPI, UART...), résultat concret.
 
 % ================= CERTIFICATIONS =================
 \section{Certifications}
-\noindent\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{5.2cm}X>{\itshape\small}r@{}}
-  AWS Academy           & \small Cloud Foundations & oct. 2025 \\[2pt]
-  Hashgraph Association & \small Hashgraph Developer (attestation de participation) & oct. 2025 \\[2pt]
-  NVIDIA                & \small AI on Jetson Nano \textbullet{} AI for Anomaly Detection \textbullet{} AI for Predictive Maintenance \textbullet{} Generative AI with Diffusion Models & janv. 2025 \\[2pt]
-  DataCamp              & \small AI Fundamentals \textbullet{} AI Ethics & janv. 2025 \\
+\noindent\begin{tabularx}{\linewidth}{@{}>{\small\bfseries}p{5cm}>{\small}X>{\itshape\small}r@{}}
+  AWS Academy           & Cloud Foundations & Oct. 2025 \\[1pt]
+  Hashgraph Association & Hashgraph Developer (attestation de participation) & Oct. 2025 \\[1pt]
+  NVIDIA                & AI on Jetson Nano \textbullet{} AI for Anomaly Detection \textbullet{} AI for Predictive Maintenance \textbullet{} Generative AI with Diffusion Models & Janv. 2025 \\[1pt]
+  DataCamp              & AI Fundamentals \textbullet{} AI Ethics & Janv. 2025 \\
 \end{tabularx}
 
-% ================= LANGUES =================
-\section{Langues}
-\small Arabe (langue maternelle) \quad$|$\quad Français (courant) \quad$|$\quad Anglais (courant) \quad$|$\quad Allemand (débutant)
+% ================= LANGUES & QUALITES =================
+\section{Langues \& qualités}
+{\small
+\textbf{Langues :} Arabe (langue maternelle) \quad$|$\quad Français (courant) \quad$|$\quad Anglais (courant) \quad$|$\quad Allemand (débutant)\\[2pt]
+\textbf{Qualités :} Autonomie, organisation, communication, leadership
+\par}
 
 \end{document}
